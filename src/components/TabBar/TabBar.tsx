@@ -28,7 +28,7 @@ const TabBar: React.FC<TabBarProps> = ({ tabs, activeTab, onTabChange }) => {
     cursor: 'pointer',
     backgroundColor: isActive ? tokens.colors["bg-bg-chun-se-jian-bian"] : 'transparent',
     ...tokens.textStyles["Body/15R"],
-    color: isActive ? tokens.colors["chong-dian-se-blue-100"] : tokens.colors["text-t3"],
+    color: isActive ? tokens.colors["text-t1"] : tokens.colors["text-t3"],
   });
 
   return (

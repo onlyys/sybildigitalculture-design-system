@@ -31,7 +31,7 @@ const Button: React.FC<ButtonProps> = ({
 
   const variantStyles = {
     primary: {
-      backgroundColor: tokens.colors["chong-dian-se-blue-100"],
+      backgroundColor: tokens.colors["text-t1"],
       color: tokens.colors["white-white"],
     },
     secondary: {

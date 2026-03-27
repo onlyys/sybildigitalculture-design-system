@@ -1070,7 +1070,7 @@ const s = {
     justifyContent: "center"
   }, S = {
     primary: {
-      backgroundColor: s.colors["chong-dian-se-blue-100"],
+      backgroundColor: s.colors["text-t1"],
       color: s.colors["white-white"]
     },
     secondary: {
@@ -1156,7 +1156,7 @@ const s = {
     cursor: "pointer",
     backgroundColor: g ? s.colors["bg-bg-chun-se-jian-bian"] : "transparent",
     ...s.textStyles["Body/15R"],
-    color: g ? s.colors["chong-dian-se-blue-100"] : s.colors["text-t3"]
+    color: g ? s.colors["text-t1"] : s.colors["text-t3"]
   });
   return /* @__PURE__ */ P.jsx("div", { style: R, children: u.map((g, S) => /* @__PURE__ */ P.jsxs(
     "div",
