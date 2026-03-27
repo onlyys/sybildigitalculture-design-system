@@ -1,0 +1,42 @@
+{
+  "name": "@zzzhangzenx/design-system",
+  "version": "0.1.0",
+  "description": "A React component library with design system tokens",
+  "main": "dist/index.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "tokens"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^4.0.0",
+    "vite-plugin-dts": "^3.0.0"
+  },
+  "keywords": [
+    "react",
+    "component-library",
+    "design-system",
+    "vite",
+    "typescript"
+  ],
+  "author": "icewhale",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

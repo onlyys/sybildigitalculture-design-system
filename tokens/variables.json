@@ -1,0 +1,185 @@
+[
+  {
+    "间距": {
+      "modes": {
+        "Mode 1": {
+          "0": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$type": "float",
+            "$value": 0
+          },
+          "2": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "慎用",
+            "$type": "float",
+            "$value": 2
+          },
+          "4": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "标签间距",
+            "$type": "float",
+            "$value": 4
+          },
+          "6": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "标题与正文间距、标签icon边距",
+            "$type": "float",
+            "$value": 6
+          },
+          "8": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "卡片内间距",
+            "$type": "float",
+            "$value": 8
+          },
+          "12": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "卡片间距、按钮边距",
+            "$type": "float",
+            "$value": 12
+          },
+          "16": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "卡片内边距",
+            "$type": "float",
+            "$value": 16
+          },
+          "20": {
+            "$scopes": [
+              "GAP",
+              "OPACITY"
+            ],
+            "$description": "页边距、模块上下间距",
+            "$type": "float",
+            "$value": 20
+          },
+          "24": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "最大上下间距",
+            "$type": "float",
+            "$value": 24
+          },
+          "28": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "最大上下间距",
+            "$type": "float",
+            "$value": 28
+          },
+          "32": {
+            "$scopes": [
+              "GAP"
+            ],
+            "$description": "最大上下间距",
+            "$type": "float",
+            "$value": 32
+          }
+        }
+      }
+    }
+  },
+  {
+    "圆角": {
+      "modes": {
+        "Mode 1": {
+          "2": {
+            "$scopes": [
+              "CORNER_RADIUS"
+            ],
+            "$description": "icon",
+            "$type": "float",
+            "$value": 2
+          },
+          "4": {
+            "$scopes": [
+              "CORNER_RADIUS"
+            ],
+            "$description": "图标",
+            "$type": "float",
+            "$value": 4
+          },
+          "8": {
+            "$scopes": [
+              "CORNER_RADIUS"
+            ],
+            "$description": "非卡片元素",
+            "$type": "float",
+            "$value": 8
+          },
+          "12": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "float",
+            "$value": 12
+          },
+          "16": {
+            "$scopes": [
+              "CORNER_RADIUS"
+            ],
+            "$description": "二级卡片 文本框",
+            "$type": "float",
+            "$value": 16
+          },
+          "24": {
+            "$scopes": [
+              "CORNER_RADIUS"
+            ],
+            "$description": "一级卡片、图片",
+            "$type": "float",
+            "$value": 24
+          },
+          "32": {
+            "$scopes": [
+              "CORNER_RADIUS"
+            ],
+            "$description": "半屏弹窗",
+            "$type": "float",
+            "$value": 32
+          }
+        }
+      }
+    }
+  },
+  {
+    "Variable collection": {
+      "modes": {
+        "Mode 1": {
+          "高亮色": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$hiddenFromPublishing": true,
+            "$type": "color",
+            "$value": "#fffbf2"
+          },
+          "高亮色1": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$hiddenFromPublishing": true,
+            "$type": "color",
+            "$value": "#b0803e"
+          }
+        }
+      }
+    }
+  }
+]
