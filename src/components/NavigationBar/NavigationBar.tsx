@@ -24,7 +24,7 @@ const NavigationBar: React.FC<NavigationBarProps> = ({
   };
 
   const titleStyle: React.CSSProperties = {
-    ...tokens.textStyles["Title/22M"],
+    ...tokens.textStyles["Body/17M"],
     margin: 0,
     color: tokens.colors["text-t1"],
   };

@@ -17,21 +17,16 @@ const Input: React.FC<InputProps> = ({
   const spacing = tokens.variables["间距"];
   const borderRadius = tokens.variables["圆角"];
 
-  const fontSizeMap = {
-    sm: '12px',
-    md: '15px',
-    lg: '17px',
-  };
-
   const style: React.CSSProperties = {
     border: `1px solid ${tokens.colors["black-b-20"]}`,
-    borderRadius: `${borderRadius["8"]}px`,
-    fontSize: fontSizeMap[size],
+    borderRadius: `${borderRadius["16"]}px`,
+    ...tokens.textStyles[size === 'lg' ? "Body/17M" : "Body/15R"],
     padding: `${spacing["8"]}px ${spacing["12"]}px`,
     width: '100%',
     boxSizing: 'border-box',
     backgroundColor: tokens.colors["white-white"],
     color: tokens.colors["text-t1"],
+    outline: 'none',
   };
 
   return (

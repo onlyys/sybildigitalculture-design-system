@@ -2,7 +2,7 @@ import { default as React } from 'react';
 
 interface ButtonProps {
     children: React.ReactNode;
-    variant?: 'primary' | 'secondary';
+    variant?: 'primary' | 'secondary' | 'danger' | 'success';
     size?: 'sm' | 'md' | 'lg';
     onClick?: () => void;
 }
