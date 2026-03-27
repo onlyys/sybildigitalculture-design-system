@@ -1,5 +1,5 @@
 {
-  "name": "@zzzhangzenx/design-system",
+  "name": "sybildigitalculture/design-system",
   "version": "0.1.0",
   "description": "A React component library with design system tokens",
   "main": "dist/index.js",
